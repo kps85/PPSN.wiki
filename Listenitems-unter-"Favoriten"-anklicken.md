@@ -1,0 +1,1 @@
+Wenn der Benutzer auf einen Eintrag unter "Favoriten" klickt, gelangt er zu dem Profil(profile.html) des Benutzers, der zu diesem Kürzel gehört.
