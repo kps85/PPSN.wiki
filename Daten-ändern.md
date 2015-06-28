@@ -1,0 +1,1 @@
+Der Benutzer kann seine ändern, in dem er in eines der Inputfields unter "Persönliche Daten" oder in das E-Mailinputfield E-Mailadresse neue Daten einträgt und auf den Submitbutton(Speichern) klickt. Diese neuen Daten werden dann in der Datenbank gespeichert (views.py, l. 275 ff). 
