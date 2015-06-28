@@ -1,0 +1,1 @@
+Wenn der Benutzer alle Pflichtfelder ausfüllt und auf absenden klickt, werden seine Daten übermittelt. Dann werden der Benutzername und die E-Mailadresse auf Einmaligkeit geprüft. Das Passwort wird auf Erfüllung der Anforderungen überprüft. Sollte alles korrekt sein, wird der User im System angelegt. 
