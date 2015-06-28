@@ -1,0 +1,1 @@
+Wenn der Benutzer auf Logout(layout/nav.html) ganz links unten klickt, wird der Benutzer aus dem System ausgeloggt und landet auf der First-Time-Use-Seite (ftu.html).
