@@ -1,0 +1,1 @@
+Wenn der Benutzer auf Startseite, Profil, Info oder Mitteilungen in der Navbar(layout/nav.html) ganz links klickt, muss er auf die entsprechende Seite weitergeleitet werden.
