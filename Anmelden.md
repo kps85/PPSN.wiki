@@ -1,0 +1,1 @@
+Wenn der Benutzer seine Anmeldedaten eingegeben hat und auf absenden geklickt hat, werden seine Daten geprüft. Sollten die Daten korrekt sein, wird der Benutzer eingeloggt. Sollten die Daten hingegen nicht korrekt sein, wird eine Errormessage ausgegeben.
