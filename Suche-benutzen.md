@@ -1,0 +1,1 @@
+Wenn der Benutzer etwas in die Suche eingibt und bestätigt, wird danach gesucht und dem Benutzer das entsprechende Ergebnis angezeigt.
