@@ -1,0 +1,1 @@
+Der Benutzer wird auf die Infoseite(info.html) weitergeleitet.
