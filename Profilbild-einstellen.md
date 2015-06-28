@@ -1,0 +1,1 @@
+Wenn der Benutzer auf das Fileinputfield(Durchsuchen) klickt und ein Bild auswählt, wird dieses zunächst überprüft, ob es sich um ein Bild handelt. Wenn es sich um ein Bild handelt, wird es hochgeladen und hoch- oder runterskaliert und in das Profil des Benutzers als Profilbild eingepflegt.
