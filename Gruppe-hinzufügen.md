@@ -1,0 +1,1 @@
+Wenn der Benutzer auf der Sidebar Gruppe hinzufügen anklickt, wird er zu einem Formular weitergeleitet, in das er Daten eintragen muss und somit eine Gruppe erstellen kann.
