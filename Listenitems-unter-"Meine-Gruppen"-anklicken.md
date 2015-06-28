@@ -1,0 +1,1 @@
+Wenn der Benutzer auf einen Eintrag unter "Gruppen" klickt, gelangt er zu der Profilseite der entsprechenden Gruppe.
