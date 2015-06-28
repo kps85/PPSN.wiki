@@ -1,0 +1,1 @@
+Wenn der Benutzer auf einen Eintrag unter "Beliebten Themen" klickt, werden ihm Posts zu diesem Thema angezeigt.
