@@ -1,0 +1,1 @@
+Wenn der Benutzer auf den Stift rechts unten klickt, kann er eine Nachricht schreiben. Mit dem Hinzufügen von &Gruppe können Gruppen, mit @User können User und mit #Thema können Themen einer Nachricht hinzugefügt werden.
