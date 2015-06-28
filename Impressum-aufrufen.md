@@ -1,0 +1,1 @@
+Wenn der Benutzer auf Impressum klickt, wird er auf die Infoseite (info.html) weitergeleitet.
