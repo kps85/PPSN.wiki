@@ -1,0 +1,1 @@
+Wenn der Benutzer in der Sidebar auf einen Listeneintrag klickt, wird zu dem entsprechenden Eintrag auf der Seite gesprungen.
