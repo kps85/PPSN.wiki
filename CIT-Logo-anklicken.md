@@ -1,0 +1,1 @@
+Wenn der Benutzer auf das CIT Logo klickt, wird er auf die CIT Seite weitergeleitet.
