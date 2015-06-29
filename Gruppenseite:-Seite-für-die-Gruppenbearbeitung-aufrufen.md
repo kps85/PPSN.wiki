@@ -1,0 +1,1 @@
+Der Benutzer klickt auf das Zahnrad in rechts neben dem Gruppennamen oder auf "Gruppenname" bearbeiten, der von ihm erstellten Gruppe. Dazu muss er der Gruppenadmin sein, welcher er per default beim Erstellen der Gruppe ist.
