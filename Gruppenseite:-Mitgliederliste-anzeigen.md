@@ -1,0 +1,1 @@
+Auf den Mitgliederbutton klicken und zur Mitgliederseite weitergeleitet werden.
