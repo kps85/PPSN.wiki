@@ -1,0 +1,1 @@
+Der Benutzer kann eine Nachricht an die Gruppe schreiben.
