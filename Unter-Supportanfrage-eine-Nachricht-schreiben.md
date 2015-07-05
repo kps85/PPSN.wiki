@@ -1,0 +1,1 @@
+Wenn der Benutzer in das Textinputfield(Betreff) und in die Textarea(Nachricht schreiben) einen Text eingetragen hat und einen Ansprechpartner aus dem Dropdownmenü(Ansprechpartner wählen) auswählt, wird an den ausgewählten Ansprechpartner eine Nachricht mit dem eingegeben Inhalt geschickt, wenn der Benutzer auf absenden klickt.
