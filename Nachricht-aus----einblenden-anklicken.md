@@ -1,0 +1,1 @@
+Wenn der Benutzer auf Nachricht ausblenden in der rechten oberen Ecke einer Nachricht klickt, kann er eine Nachicht ausblenden. Diese Nachrichten wird fortan ausgeblendet, kann aber durch einen Klick auf Nachricht einblenden wieder eingeblendet werden.
