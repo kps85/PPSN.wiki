@@ -1,0 +1,1 @@
+Der Gruppenadmin kann durch einen Klick auf den Button(Zum Admin machen) ein anderes Mitglied zum Gruppenadmin machen.
