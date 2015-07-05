@@ -1,0 +1,1 @@
+Sobald der Benutzer  eine Nachricht geschrieben hat, steht ihm ein 10 minütiger Zeitintervall zur Verfügung, um seine Nachricht zu editieren. Dies kann er überall tun, wo seine Nachricht erscheint.
