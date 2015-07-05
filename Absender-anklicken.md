@@ -1,0 +1,1 @@
+Wenn der Benutzer den Absender einer Nachricht anklickt, landet er auf dem Profil des Users.
