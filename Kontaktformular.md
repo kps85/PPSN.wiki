@@ -1,0 +1,1 @@
+Wenn der Benutzer in das Textinputfield(Betreff) und in die Textarea(Nachricht schreiben) einen Text eingetragen hat und ein Thema aus dem Dropdownmenü(Thema wählen) auswählt, wird eine Nachricht mit dem eingegeben Inhalt an das Supportteam geschickt, wenn der Benutzer auf absenden klickt.
