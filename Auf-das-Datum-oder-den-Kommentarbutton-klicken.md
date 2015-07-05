@@ -1,0 +1,1 @@
+Wenn der Benutzer auf das Datum einer Nachricht oder auf den Kommentarbutton klickt, wird die Nachricht samt der dazugehörigen Konversation angezeigt.
