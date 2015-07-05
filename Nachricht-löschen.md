@@ -1,0 +1,1 @@
+Sobald der Benutzereine Nachricht geschrieben hat, steht ihm die Option zur Verfügung, seine Nachricht zu löschen. Wenn er auf den Deletebutton klickt, erscheint ein Bestätigungsdialog. Wenn er auf den Submitbutton(Nachricht löschen) klickt, wird die Nachricht gelöscht. Wenn der Benutzer auf den Button(Abbrechen) klickt, landet er wieder auf der Profilseite (profil.html).
