@@ -1,0 +1,1 @@
+Der Benutzer verlässt die Gruppe.
