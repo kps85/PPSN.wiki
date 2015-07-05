@@ -1,0 +1,1 @@
+Der ignorierte Benutzer wird komplett mit all seinen Nachrichten ausgeblendet oder wieder eingeblendet.
