@@ -1,0 +1,1 @@
+Wenn der Benutzer auf antworten klickt, kann er direkt auf eine Nachricht auf seiner Startseite antworten,
