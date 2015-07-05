@@ -1,0 +1,1 @@
+Der Gruppenadmin kann mit einem Klick auf den Button(Mitglied entfernen) das entsprechende Mitglied aus seiner Gruppe entfernen.
