@@ -1,0 +1,1 @@
+Wenn der Benutzer auf den mehr Benachrichtigungen laden Button klickt, werden weitere Benachrichtigungen geladen.
