@@ -1,0 +1,1 @@
+Wenn der Benutzer auf Kommentar ausblenden in der rechten oberen Ecke einer Nachricht klickt, kann er einen Kommentar ausblenden. Dieser Kommentar wird fortan ausgeblendet, kann aber durch einen Klick auf Kommentar einblenden wieder eingeblendet werden.
