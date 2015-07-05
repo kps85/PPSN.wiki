@@ -1,0 +1,1 @@
+Wenn die Gruppe nur noch aus dem Gruppenadmin besteht kann der Gruppenadmin auf den Deletebutton(Gruppe löschen) klicken und im folgenden Löschdialog entscheidne, ob er die Gruppe löschen möchte. Klickt der Gruppenadmin auf den Submitbutton(Ja, ich will!) wird die Gruppe gelöscht. Klickt er auf den Button(Ok, doch nicht.) gelangt er zurück zur Gruppenbearbeitungsseite.
