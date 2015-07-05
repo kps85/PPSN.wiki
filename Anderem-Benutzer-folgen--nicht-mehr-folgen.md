@@ -1,0 +1,1 @@
+Der Benutzer kann mit dem Klick auf den Submitbutton(folgen) einem Benutzer folgen oder mit einem Klick auf den Submitbutton(nicht folgen) ihm nicht mehr folgen.
